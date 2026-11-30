@@ -5,7 +5,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=dmzazz)
 - 👀 I’m interested in **Software Developer**
 - 🌱 I’m currently learning **Typescript**, **NextJs**, **Prisma**, **Zustand**
-- 👨‍💻 All of my projects are available at [dimasazizir.vercel.app](https://dimasazizir.vercel.app)
+- 👨‍💻 All of my projects are available at [masmas.my.id](https://masmas.my.id)
 - 📫 How to reach me [dmzazz9@gmail.com](mailto:dmzazz9@gmail.com)
 
 <h2>💻 Working on:</h2>
